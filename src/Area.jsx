@@ -1,7 +1,6 @@
 import {Nav1, Nav3} from './Components/Nav'
 import mobile from './assets/mobile.png'
 import {Section1, Label, Label2} from './Components/Sections'
-import menuIcon from './assets/hamburger.svg'
 import canyon from './assets/canyon.png'
 import DesktopCanyon from './assets/Desktop Canyon.png'
 
@@ -33,8 +32,6 @@ const [currentNav, setCurrentNav] = useState(white);
 return(
 <div
 // onClick = {() => setCurrentNav (currentNav === white ? black:white)}
-listclassName='hidden'
-
 className={`!font-mono font-extrabold ${currentNav}`}>
 <Nav1 
 
